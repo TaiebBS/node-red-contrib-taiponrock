@@ -1,5 +1,5 @@
 {
-  "name": "red-contrib-taiponrock",
+  "name": "@taiebbs/red-contrib-taiponrock",
   "version": "1.0.2",
   "description": "Node description (displayed as a library or installation description)",
   "main": "node.js",
