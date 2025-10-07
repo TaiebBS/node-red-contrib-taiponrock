@@ -1,6 +1,6 @@
 {
   "name": "red-contrib-taiponrock",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "Node description (displayed as a library or installation description)",
   "main": "node.js",
   "scripts": {
